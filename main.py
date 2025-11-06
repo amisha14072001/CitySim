@@ -592,7 +592,7 @@ States update weekly based on desirability!
     def _on_canvas_click(self, event):
         """Handle canvas click events."""
         a,b= self._canvas_to_grid(event.x, event.y)#Change here 
-        self.last_click_pos = (grid_x, grid_y)
+        self.last_click_pos = (,)
         
         if not self.city.is_valid_position(grid_x, grid_y):
             return
